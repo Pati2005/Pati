@@ -1,9 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>Numerical Problem</title></head>
+<head><meta charset="UTF-8"><title>Numerical Problem — RC Charging</title></head>
 <body>
-  <h1>Numerical Problem</h1>
-  <p>Governing equation: [REPLACE WITH YOUR EQUATION AND UNITS]</p>
+  <h1>Numerical Problem #8: RC Charging Circuit</h1>
+
+  <h2>Model and Assumptions</h2>
+  <p>A series DC circuit with source voltage V_s = 5 V, resistor R = 1000 ohm, and capacitor C = 0.001 F, initially uncharged (V_C(0) = 0 V). Assumes ideal lumped components and constant R and C.</p>
+
+  <h2>Governing Equation (with Units)</h2>
+  <p>dV_C/dt = (V_s - V_C) / (R * C), where V_C is capacitor voltage (V), t is time (s), V_s = 5 V is source voltage, R = 1000 ohm is resistance, and C = 0.001 F is capacitance.</p>
+
+  <h2>Derivative Derived by Hand</h2>
+  <p>f(t, V_C) = dV_C/dt = (5 - V_C) / (1000 * 0.001) = 5 - V_C (V/s), with partial derivative df/dV_C = -1 / (R * C) = -1.0 s^-1.</p>
+
+  <h2>Iteration / Step Results (step size h = 0.2 s)</h2>
+  <table border="1" cellpadding="6">
+    <tr><th>t (s)</th><th>Forward Euler V_C (V)</th><th>RK4 V_C (V)</th><th>Exact V_C (V)</th></tr>
+    <tr><td>0.0</td><td>0.0000</td><td>0.0000</td><td>0.0000</td></tr>
+    <tr><td>0.2</td><td>1.0000</td><td>0.9063</td><td>0.9063</td></tr>
+    <tr><td>0.4</td><td>1.8000</td><td>1.6484</td><td>1.6484</td></tr>
+    <tr><td>0.6</td><td>2.4400</td><td>2.2559</td><td>2.2559</td></tr>
+    <tr><td>0.8</td><td>2.9520</td><td>2.7533</td><td>2.7534</td></tr>
+    <tr><td>1.0</td><td>3.3616</td><td>3.1606</td><td>3.1606</td></tr>
+  </table>
+
+  <h2>Independent Check</h2>
+  <p>At one time constant t = tau = R * C = 1.0 s, the exact analytical solution V_C(t) = V_s * (1 - exp(-t / (R * C))) = 5 * (1 - exp(-1)) = 3.1606 V (63.21% of V_s), matching RK4 (3.1606 V) to four decimal places.</p>
+
   <p><a href="index.html">Back to Home</a></p>
 </body>
 </html>
