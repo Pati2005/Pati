@@ -5,7 +5,7 @@
 - **Name:** Energy Efficiency, UCI Machine Learning Repository (I found and chose this dataset myself)
 - **Source:** https://archive.ics.uci.edu/dataset/242/energy+efficiency
 - **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0)
-- **Citation:** Tsanas, A. & Xifara, A. (2012). Energy Efficiency [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C51307
+- **Citation:** see reference [1]. The licence asks for credit to the creators, which this citation and link give.
 - **What one row is:** one simulated residential building shape.
 - **Size:** 768 rows, 8 input features.
 - **Features:** relative compactness (X1), surface area (X2), wall area (X3), roof area (X4), overall height (X5), orientation (X6), glazing area (X7), glazing area distribution (X8).
@@ -94,11 +94,15 @@ Increase in test MAE (kWh/m^2) when one feature is shuffled:
 
 The buildings are computer simulations made from a small set of basic shapes, so very similar buildings can be in both the training and the test rows. Errors on real, new buildings may be larger.
 
-## 8. Sources
+## 8. References (IEEE style)
 
-1. Tsanas, A. & Xifara, A. (2012). Accurate quantitative estimation of energy performance of residential buildings using statistical machine learning tools. *Energy and Buildings*, 49, 560-567.
-2. Breiman, L. (2001). Random forests. *Machine Learning*, 45, 5-32.
-3. Pedregosa, F. et al. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research*, 12, 2825-2830.
+[1] A. Tsanas and A. Xifara, "Energy Efficiency," UCI Machine Learning Repository, 2012. [Online]. Available: https://doi.org/10.24432/C51307
+
+[2] A. Tsanas and A. Xifara, "Accurate quantitative estimation of energy performance of residential buildings using statistical machine learning tools," *Energy and Buildings*, vol. 49, pp. 560-567, 2012.
+
+[3] L. Breiman, "Random forests," *Machine Learning*, vol. 45, no. 1, pp. 5-32, 2001.
+
+[4] F. Pedregosa et al., "Scikit-learn: Machine learning in Python," *J. Mach. Learn. Res.*, vol. 12, pp. 2825-2830, 2011.
 
 ## 9. AI-use statement
 
