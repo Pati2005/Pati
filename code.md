@@ -1,5 +1,7 @@
 # Code
 
+[Back to home](index.md)
+
 Every number on this site is printed by one of these scripts.
 
 | Script | What it does | Run command |
@@ -19,4 +21,6 @@ python code/compare_models.py
 
 Versions used: Python 3.13.18, NumPy 2.5.5, pandas 3.1.2, scikit-learn 1.9.1, Matplotlib 3.11.2. The seed is fixed at 42, so every run prints the same numbers.
 
-[Back to home](index.md)
+## AI-use statement
+
+I used Claude (Anthropic) to help choose the dataset, write `code/compare_models.py` and draft the text of these pages. I used Gemini (Google) to help prepare my Week 10 slides. I ran all the code myself and checked that every number on the site comes from my scripts.

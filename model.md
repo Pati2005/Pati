@@ -63,6 +63,8 @@ All models beat the dummy. Both tree models are far better than linear regressio
 
 ![Learning curve: training and validation MAE (kWh/m^2) against the number of training rows](learning_curve.png)
 
+*Figure 1: training and validation MAE (kWh/m^2) against the number of training rows (count) for the random forest. The validation MAE keeps falling and stays above the training MAE, so the model is limited by variance.*
+
 **Finding: limited by variance, not bias.** The training MAE is low (0.128 kWh/m^2), but the validation MAE is higher (0.344 kWh/m^2), a gap of 0.216 kWh/m^2. The validation MAE is still falling as rows are added, so more data would probably help.
 
 ### Residuals (test rows, true minus predicted)
@@ -70,6 +72,8 @@ All models beat the dummy. Both tree models are far better than linear regressio
 Mean residual: -0.014 kWh/m^2, standard deviation 0.490 kWh/m^2, largest |residual| 1.286 kWh/m^2. The MAE is 0.198 kWh/m^2 for buildings with a predicted load below the median, and 0.507 kWh/m^2 above the median.
 
 ![Residuals (kWh/m^2) against predicted heating load (kWh/m^2) on the test rows](residuals.png)
+
+*Figure 2: residuals (true minus predicted, kWh/m^2) against the predicted heating load (kWh/m^2) on the test rows. The residuals are centred on 0, and they spread wider for buildings with a high predicted load.*
 
 **Finding:** the mean residual is close to 0, so the model does not over- or under-predict on average. The errors are larger for buildings with a high heating load.
 
