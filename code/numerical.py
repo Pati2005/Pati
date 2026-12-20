@@ -19,6 +19,7 @@ def solve(h):
         ts.append(i * h); ves.append(ve); vrs.append(vr)
     return ts, ves, vrs
 v_ex = exact(t_end)
+print(f"Time constant tau = R*C = {R*C:.1f} s, dg/dV_C = -1/(R*C) = {-1/(R*C):.1f} s^-1")
 print(f"Exact V_C(1.0 s) = {v_ex:.6f} V")
 print("h (s) | Euler V_C(1.0) (V) | Euler error (V) | RK4 V_C(1.0) (V) | RK4 error (V)")
 e_err, r_err = [], []
